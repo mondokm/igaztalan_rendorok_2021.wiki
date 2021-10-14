@@ -2,7 +2,7 @@ Webszerver biztonsági tesztesetek:
 * Minden abuse case-hez egy teszteset
 * Minden api elérési ponthoz teszteset
 
-CAFF parser tesztelése:
+CAFF parser dinamikus tesztelése:
 * Fuzzing ([afl](https://github.com/google/AFL))
 * Memóriaszivárgás ellenőrzése ([valgrind](https://www.valgrind.org))
 * Példa CAFF fájlokkal tesztesetek
