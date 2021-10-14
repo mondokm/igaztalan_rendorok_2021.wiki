@@ -4,10 +4,10 @@
 *	User funkcionalitás: a felhasználó képes bejelentkezni és beregisztrálni a magát az alkalmazásba.
 *	Admin funkcionalitás: az adminisztrátor képes bejelentkezni az alkalmazásba és utána törölheti a felhasználókat, illetve módosíthatja a felhasználói adatokat.
 
-_1. ábra_
+![](https://i.imgur.com/JEhQqUE.png)
 
 **CAFF funkcionalitás**
 * A felhasználó képes CAFF fájlok feltöltésére, letöltésére. Emellett tud keresni CAFF fájlok között és kommenteket is fűzhet ezekhez. Azonban ezek a lehetőségek csak a bejelentkezés után érhetők el számára.
 * Az adminisztrátor nem képes a CAFF fájlokkal való interakcióra, ehhez mindenféleképpen egy felhasználói fiók szükséges (design decision).
 
-_2. ábra CAFF funkcionalitás UML_
+![](https://i.imgur.com/LXdXSWS.png)
