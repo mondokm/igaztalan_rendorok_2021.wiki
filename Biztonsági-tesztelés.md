@@ -3,8 +3,8 @@ Webszerver biztonsági tesztesetek:
 * Minden api elérési ponthoz teszteset
 
 CAFF parser tesztelése:
-* Fuzzing (afl)
-* Memóriaszivárgás ellenőrzése (valgrind)
+* Fuzzing ([afl](https://github.com/google/AFL))
+* Memóriaszivárgás ellenőrzése ([valgrind](https://www.valgrind.org))
 * Példa CAFF fájlokkal tesztesetek
 * CAFF -> CIFF felbontás tesztesetek
 
