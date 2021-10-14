@@ -1,0 +1,1 @@
+UML komponens diagram
