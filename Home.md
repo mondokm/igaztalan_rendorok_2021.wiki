@@ -3,6 +3,9 @@
 ## CAFF parser
 * C++11
 * CLion
+* afl
+* valgrind
+* gcc
 
 ## Szerver
 * Kotlin
