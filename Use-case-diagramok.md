@@ -3,4 +3,4 @@
 **User management:**
 *	User funkcionalitás: a felhasználó képes bejelentkezni és beregisztrálni a magát az alkalmazásba.
 *	Admin funkcionalitás: az adminisztrátor képes bejelentkezni az alkalmazásba és utána törölheti a felhasználókat, illetve módosíthatja a felhasználói adatokat.
-![](https://imgur.com/a/fJIBFop)
+![](https://imgur.com/bpmivom)
