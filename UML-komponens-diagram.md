@@ -1,5 +1,3 @@
-UML komponens diagram
-
 ![Component diagram](https://i.imgur.com/8t0Yym9.png)
 
 A rendszer a következő interfészeket nyújtja a felhasználó számára:
