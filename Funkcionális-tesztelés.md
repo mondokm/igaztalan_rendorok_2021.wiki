@@ -1,0 +1,1 @@
+Funkcionális tesztelés
