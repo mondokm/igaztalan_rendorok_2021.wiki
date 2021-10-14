@@ -1,1 +1,11 @@
-Welcome to the igaztalan_rendorok_2021 wiki!
+# Használt technológiák:
+
+## CAFF parser
+* C++11
+
+## Szerver
+* Kotlin
+* Spring Boot
+
+## Frontend
+* _todo_
