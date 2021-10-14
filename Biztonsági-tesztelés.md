@@ -9,7 +9,7 @@ CAFF parser tesztelése:
 * CAFF -> CIFF felbontás tesztesetek
 
 Statikus elemző: 
-* Detekt + SonarQube
+* [Detekt](https://github.com/detekt/detekt) + [SonarQube](https://www.sonarqube.org)
 
 Coding standard:
 * [SEI CERT for C++](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88046682)
