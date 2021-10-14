@@ -12,4 +12,5 @@ Statikus elemző:
 * Detekt + SonarQube
 
 Coding standard:
+* [SEI CERT for C++](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88046682)
 
