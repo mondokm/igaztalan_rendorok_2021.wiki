@@ -8,6 +8,6 @@
 
 **CAFF funkcionalitás**
 * A felhasználó képes CAFF fájlok feltöltésére, letöltésére. Emellett tud keresni CAFF fájlok között és kommenteket is fűzhet ezekhez, illetve a sajátjait törölheti is. Azonban ezek a lehetőségek csak a bejelentkezés után érhetők el számára.
-* Az adminisztrátor nem képes a CAFF fájlokkal való interakcióra, ehhez mindenféleképpen egy felhasználói fiók szükséges (design decision).
+* Az ezek mellett képes CAFF fájlok törlésére is.
 
 ![](https://i.imgur.com/jkuCKTN.png)
