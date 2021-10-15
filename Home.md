@@ -14,4 +14,7 @@
 * IntelliJ IDEA
 
 ## Frontend
-* _todo_
+* Swift
+* SwiftUI + Combine
+* Swiftlint
+* Xcode
