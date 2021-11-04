@@ -1,7 +1,7 @@
 # Használt technológiák:
 
 ## CAFF parser
-* C++11
+* C++20
 * CLion
 * afl
 * valgrind
