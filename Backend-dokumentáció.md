@@ -74,3 +74,7 @@ A felhasználók két szerepkörrel rendelkezhetnek (`ROLE_USER`, `ROLE_ADMIN`).
 ### Regisztráció
 
 Regisztráció a `POST /user/sign-up` endpointon lehetséges. A regisztrált felhasználók `ROLE_USER` szerepkört kapnak. A felhasználónévnek egyedinek kell lennie, a jelszót a [passay](https://www.passay.org) könyvtár segítségével validáljuk (minimum hossz, szükséges karakterek, nem megengedett sorozatok).
+
+### Bejelentkezés
+
+Bejelentkezés a `POST /login` endpointon lehetséges. Helyes jelszó és felhasználónév megadásakor a válasz tartalmaz egy tokent, mely a korlátozott endpointok elérésére használható. A token a debugolás megkönnyítése érdekében 5 napig érvényes, de ez átállítható.
