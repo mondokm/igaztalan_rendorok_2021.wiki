@@ -7,3 +7,10 @@
 * Tesztelési tervek
     * [Funkcionális tesztelés](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Funkcion%C3%A1lis-tesztel%C3%A9s)
     * [Biztonsági tesztelés](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Biztons%C3%A1gi-tesztel%C3%A9s)
+* Dokumentáció
+    * [Natív parser](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/CAFF-parser-dokument%C3%A1ci%C3%B3)
+    * [Backend](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Backend-dokument%C3%A1ci%C3%B3)
+    * [Frontend]()
+    * [Statikus elemzés](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Statikus-elemz%C5%91k-haszn%C3%A1lat%C3%A1nak-eredm%C3%A9nyei)
+    * [Dinamikus tesztelés]()
+    * [Funkcionális tesztelés]()
