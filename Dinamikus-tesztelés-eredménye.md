@@ -15,7 +15,15 @@ Nem történt szivárgás
 
 ### 2. példa caff (1.caff)
 
+![](https://i.imgur.com/PgVVWMf.png)
+
+Nem történt szivárgás
+
 ### 3. példa caff (1.caff)
+
+![](https://i.imgur.com/Dz1utPC.png)
+
+Nem történt szivárgás
 
 ### Hibás caff
 
@@ -24,6 +32,10 @@ Nem történt szivárgás
 Nem történt szivárgás
 
 ### Üres caff
+
+![](https://i.imgur.com/iODw2W8.png)
+
+Nem történt szivárgás
 
 # Fuzzing
 
