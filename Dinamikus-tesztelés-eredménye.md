@@ -1,7 +1,7 @@
 A caff parser dinamikus tesztelését a következő esetekkel végeztük el
 * Példa caff fájlok (3 fájl)
 * Hibás caff fájl
-* Üres caff fájl
+* Nem létező caff fájl
 
 # Valgrind
 
@@ -31,7 +31,7 @@ Nem történt szivárgás
 
 Nem történt szivárgás
 
-### Üres caff
+### Nem létező caff
 
 ![](https://i.imgur.com/iODw2W8.png)
 
