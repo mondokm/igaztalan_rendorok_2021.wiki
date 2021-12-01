@@ -16,6 +16,9 @@ Egy CAFF-blokkot reprezentáló osztály.
 ### `CaffParser::Block::Type`
 Egy enum, ami a CAFF-blokk típusát határozza meg. Lehetséges értékei header esetén 0x1, credits esetén 0x2, animation esetén pedig 0x3.
 
+### `CaffParser::Frame`
+Egy képkockát reprezentáló struktúra.
+
 
 ## Metódusok
 
@@ -41,15 +44,13 @@ Segédfüggvény, ami visszaadja a CAFF magic-et tartalmazó statikus listaobjek
 Segédfüggvény. Megkapja egy CAFF első blokkját. Megnézi, hogy az valóban header típusú-e, különben kivételt dob. Végül visszaadja a headerben meghatározott számát a frame-eknek, amit aztán integritásvizsgálatra használunk fel.
 
 ### `CaffParser::Block::Block`
-Blokk konstruktora. Ha a type bájtot nem sikerült `CaffParser::Block::Type`-pá konvertálni.
+Blokk konstruktora. Hibát dob, ha:
+ - a type bájt értéke érvénytelen
+ - a blokk hossza nem egyezik a jelzett hosszal
+ - ha a blokk header típusú, de hiányzik a CAFF magic
 
+### `CaffParser::Frame::Frame`
+Képkocka konstruktora. Hibát dob, ha a pixellista hossza nem egyezik a jelzett mérettel (képszélesség * képmagasság * színcsatornák száma)
 
-
-
-
-
-
-
-
-
-
+### `CaffParser::Frame::ciffMagic`
+Segédfüggvény, ami visszaadja a CIFF magic-et tartalmazó statikus listaobjektumot. Az integritásvizsgálatot segíti.
