@@ -62,3 +62,15 @@ Az adatbázisunk a következő táblákból áll:
 ER diagram:
 
 ![](https://i.imgur.com/Cv4CokB.png)
+
+# Felhasználókezelés
+
+A felhasználókezelést JWT token alapon a Spring securityt használva valósítottuk meg. 
+
+### Szerepkörök
+
+A felhasználók két szerepkörrel rendelkezhetnek (`ROLE_USER`, `ROLE_ADMIN`). Az admin felhasználók minden endpointot elérnek, míg a normál felhasználók több endpointot nem érnek el, vagy csak korlátozva érik el (pl nem adhatnak meg tetszőleges id-t). A szerepköröket a token alapján ellenőrizzük.
+
+### Regisztráció
+
+Regisztráció a `POST /user/sign-up` endpointon lehetséges. A regisztrált felhasználók `ROLE_USER` szerepkört kapnak. A felhasználónévnek egyedinek kell lennie, a jelszót a [passay](https://www.passay.org) könyvtár segítségével validáljuk (minimum hossz, szükséges karakterek, nem megengedett sorozatok).
