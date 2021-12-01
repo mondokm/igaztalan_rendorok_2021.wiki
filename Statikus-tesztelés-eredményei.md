@@ -19,3 +19,15 @@ Láthatóan nem hibákat talált, hanem csak néhány nem használt importot, am
 ![](https://i.imgur.com/c6Xj27B.jpg)
 
 ## Detekt
+
+A SonarQube után a Detekt nevű statikus elemzőt is futtattuk a backend programunkon, ami egy gyakran használt statikus elemző Kotlin nyelven írt programok elemzésére. A futtatás után a következő hibákat kaptuk
+
+![](https://i.imgur.com/DwvJNdu.jpg)
+
+Ahogy látható ezek nagy része könnyen javítható NewLineAtEndOfFile észrevétel volt, vagyis, hogy a fájljaink végéről hiányzott egy üres sor. Ezt gyorsan orvosolva jobban látszott a többi hiba:
+
+![](https://i.imgur.com/C4urUse.jpg)
+
+A WildcardImport-ok a "package.*" típusú importokra hívták fel a figyelmünket, melyek közül azonban egyedül a Configuration.kt fájlban levőt javítottuk, a többi esetben az ilyen típusú importok vagy az org.springframework, vagy a saját programunk mappáiból lettek importálva. Ezeket a mappákat megbízhatónak tekintjük, tehát nem pontosítottuk az importokat.
+
+A többi hiba False Positive, tehát valójában nem okozatnak gondot pl. a ReturnCount rövid függvények esetén került detektálásra, vagyis a több return metódus nem okoz bonyolultságot, sőt azon függvényekben szükségesek is a hibakezelés szempontjából.
