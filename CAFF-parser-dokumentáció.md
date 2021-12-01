@@ -4,7 +4,7 @@ A dokumentációban bemutatjuk a Parser típusait, azok feladatait, valamint az 
 ## Típusok
 
 ### `GifWriter`
-Egy nyílt forráskódú GIF-készítő könyvtár, amit átírtuk C++-ra, hogy kiküszöböljük a nyers pointerkezelést.
+Egy nyílt forráskódú GIF-készítő könyvtár, amit átírtuk C++20-ra, hogy kiküszöböljük a nyers pointerkezelést.
 Az eredeti könyvtár elérhető a következő linken: https://github.com/charlietangora/gif-h
 
 ### `CaffParser`
