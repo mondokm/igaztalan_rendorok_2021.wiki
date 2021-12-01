@@ -73,7 +73,7 @@ A felhasználók két szerepkörrel rendelkezhetnek (`ROLE_USER`, `ROLE_ADMIN`).
 
 ### Regisztráció
 
-Regisztráció a `POST /user/sign-up` endpointon lehetséges. A regisztrált felhasználók `ROLE_USER` szerepkört kapnak. A felhasználónévnek egyedinek kell lennie, a jelszót a [passay](https://www.passay.org) könyvtár segítségével validáljuk (minimum hossz, szükséges karakterek, nem megengedett sorozatok).
+Regisztráció a `POST /user/sign-up` endpointon lehetséges. A regisztrált felhasználók `ROLE_USER` szerepkört kapnak. A felhasználónévnek egyedinek kell lennie, a jelszót a [passay](https://www.passay.org) könyvtár segítségével validáljuk (minimum hossz, szükséges karakterek, nem megengedett sorozatok). A jelszavakat hashelve tároljuk, amihez a [BCrypt](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/crypto/bcrypt/BCryptPasswordEncoder.html) algoritmust használjuk.
 
 ### Bejelentkezés
 
