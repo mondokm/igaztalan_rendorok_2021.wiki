@@ -49,3 +49,16 @@ A következő endpointokat valósítottuk meg:
 * `GET /caff/find` : caff keresés kulcsszó alapján
   * Request param: kulcsszó
   * Response body: caff leírók tömbje (cím, id, szerző id, base64 előnézet, kulcsszavak, kommentek)
+
+# Adatbázis
+
+Az adatbázisunk a következő táblákból áll:
+
+* CaffEntity: caff fájlok adatainak tárolására
+* CommentEntity: kommentek tárolására
+* UserEntity: felhasználók tárolására
+* RoleEntity: felhasználói szerepek tárolására
+
+ER diagram:
+
+![](https://i.imgur.com/Cv4CokB.png)
