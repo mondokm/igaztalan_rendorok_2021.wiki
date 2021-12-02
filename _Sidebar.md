@@ -14,4 +14,4 @@
 * Tesztelési dokumentáció
     * [Statikus elemzés](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Statikus-elemz%C5%91k-haszn%C3%A1lat%C3%A1nak-eredm%C3%A9nyei)
     * [Dinamikus tesztelés](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Dinamikus-tesztel%C3%A9s-eredm%C3%A9nye)
-    * [Funkcionális tesztelés]()
+    * [Funkcionális tesztelés](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Funkcion%C3%A1lis-tesztel%C3%A9s-dokument%C3%A1ci%C3%B3)
