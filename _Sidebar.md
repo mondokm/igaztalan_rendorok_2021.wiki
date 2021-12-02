@@ -10,7 +10,7 @@
 * Implementációs dokumentáció
     * [Natív parser](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/CAFF-parser-dokument%C3%A1ci%C3%B3)
     * [Backend](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Backend-dokument%C3%A1ci%C3%B3)
-    * [Frontend]()
+    * [Frontend](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Frontend-dokument%C3%A1ci%C3%B3)
 * Tesztelési dokumentáció
     * [Statikus elemzés](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Statikus-elemz%C5%91k-haszn%C3%A1lat%C3%A1nak-eredm%C3%A9nyei)
     * [Dinamikus tesztelés](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Dinamikus-tesztel%C3%A9s-eredm%C3%A9nye)
