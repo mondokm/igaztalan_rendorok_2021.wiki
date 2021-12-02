@@ -31,3 +31,7 @@ Ahogy látható ezek nagy része könnyen javítható NewLineAtEndOfFile észrev
 A WildcardImport-ok a "package.*" típusú importokra hívták fel a figyelmünket, melyek közül azonban egyedül a Configuration.kt fájlban levőt javítottuk, a többi esetben az ilyen típusú importok vagy az org.springframework, vagy a saját programunk mappáiból lettek importálva. Ezeket a mappákat megbízhatónak tekintjük, tehát nem pontosítottuk az importokat.
 
 A többi hiba False Positive, tehát valójában nem okozatnak gondot pl. a ReturnCount rövid függvények esetén került detektálásra, vagyis a több return metódus nem okoz bonyolultságot, sőt azon függvényekben szükségesek is a hibakezelés szempontjából.
+
+## SwiftLint
+
+A frontend részen a SwiftLint nevű statikus elemzőt használtuk, ami egy gyakran használt statikus elemző Kotlin nyelven írt programok elemzésére, és real time ad visszajelzést. Az általa jelzett hibákat a kód írása során javítottuk, így ezeket nem hagytuk benne a kódban.
