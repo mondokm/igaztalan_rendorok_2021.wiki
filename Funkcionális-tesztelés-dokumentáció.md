@@ -1,4 +1,4 @@
-A funkcionális teszteléshez a következő teszteseteket fogjuk használni (minden szekvenciadiagram minden helyes és hibás lefutásához legalább 1 eset). Minden tesztesetet manuális teszt alá vetettük, és így ellenőriztük a helyességét.
+A funkcionális teszteléshez a következő teszteseteket fogjuk használni (minden szekvenciadiagram minden helyes és hibás lefutásához legalább 1 eset). Minden tesztesetet manuális teszt alá vetettünk, és így ellenőriztük a helyességét.
 
 |                          |                                            | Sikeres volt?                            |
 |--------------------------|--------------------------------------------|------------------------------------------|
