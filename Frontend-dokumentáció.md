@@ -80,10 +80,12 @@ Ha ezenkívül megadja az admin a felhasználó (új) felhasználónevét (`User
 
 ## Külső könyvtárak
 
-- Alamofire: a legelterjedtebb hálózati réteget kezelő könyvtár. Együttműködik a Swaggerrel, melyet használva a hálózati réteget generálni tudtuk. Így a módosítások csak ezt a generálást érintik, és az alkalmazás kódjába kevesebb módosítást igényelnek ezek a változások. Open source könyvtár. Az Apple által megírt URLSession rétegre épít, így biztonsági szempontból a teljesen (Apple) natív megközelítéshez van nagyon közel.
+- [Alamofire](https://github.com/Alamofire/Alamofire): a legelterjedtebb hálózati réteget kezelő könyvtár. Együttműködik a Swaggerrel, melyet használva a hálózati réteget generálni tudtuk. Így a módosítások csak ezt a generálást érintik, és az alkalmazás kódjába kevesebb módosítást igényelnek ezek a változások. Open source könyvtár. Az Apple által megírt URLSession rétegre épít, így biztonsági szempontból a teljesen (Apple) natív megközelítéshez van nagyon közel.
 
-- Kingfisher: a képek animálásában segített ez a könyvtár. Szintén elterjedt, sokan használják, open source könyvtár.
+- [Kingfisher](https://github.com/onevcat/Kingfisher): a képek animálásában segített ez a könyvtár. Szintén elterjedt, sokan használják, open source könyvtár.
 
-- Swinject: dependency injection könyvtár, az app fejlesztését (modularizációját) könnyítette meg. Biztonsági rést nem hozott az appba. Open source.
+- [Swinject](https://github.com/Swinject/Swinject): dependency injection könyvtár, az app fejlesztését (modularizációját) könnyítette meg. Biztonsági rést nem hozott az appba. Open source.
 
-- Valet: a Valet egy modern keychain wrapper, mely elrejti előlünk a keychain régies, nem objektumorientált részeit. Open source, kódja megbízhatóan működik. Elterjedt könytár.
+- [Valet](https://github.com/square/Valet): a Valet egy modern keychain wrapper, mely elrejti előlünk a keychain régies, nem objektumorientált részeit. Open source, kódja megbízhatóan működik. Elterjedt könytár.
+
+Minden külső könyvtárat a legújabb, Apple által javasolt, általa készített SPM (Swift Package Manager) dependency managerrel hoztuk be a projektbe.
