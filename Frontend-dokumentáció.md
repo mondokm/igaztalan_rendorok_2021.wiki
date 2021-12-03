@@ -46,6 +46,8 @@ A felső navigációs sáv jobb oldalán látható két gombbal lehet törölni 
 
 Egy caff fájl részleteit láthatja a felhasználó. A fenti kép a caff fájl előnézete (mely animálódik), és alatta megjelennek a kommentek (ha vannak). Új kommentet a + ikonra nyomva lehet hozzáfűzni, melyet a másik a + ikonra nyomva lehet véglegesíteni (feltölteni).
 
+Az adminnak lehetősége van törölni is a képet. Ezt a komment gomb melletti kuka ikonnak teheti meg.
+
 <img src="https://i.imgur.com/XTkbxQ3.png" width="333">
 
 <img src="https://i.imgur.com/oQffWAI.png" width="333">
