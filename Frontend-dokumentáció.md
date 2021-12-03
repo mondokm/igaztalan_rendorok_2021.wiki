@@ -48,9 +48,11 @@ Egy caff fájl részleteit láthatja a felhasználó. A fenti kép a caff fájl 
 
 Az adminnak lehetősége van törölni is a képet. Ezt a komment gomb melletti kuka ikonnak teheti meg.
 
-<img src="https://i.imgur.com/XTkbxQ3.png" width="333">
+Letölteni a teljes caff fájlt a kuka (vagy +) gomb melletti download gombbal lehet.
 
-<img src="https://i.imgur.com/oQffWAI.png" width="333">
+<img src="https://i.imgur.com/WludJ1K.png" width="333">
+
+<img src="https://i.imgur.com/s9OrUTh.png" width="333">
 
 ### Caff keresése (`SearchView`)
 
