@@ -36,19 +36,31 @@ A tabok jelentik az app központját. A lenti tabokkal tud a felhasználó a fun
 
 ### Főképernyő (galéria) (`GalleryView`)
 
-
+Ezen a képernyőn az összes feltöltött caff fájlt (a nevükkel együtt) látja a felhasználó egy listában. Bármelyikre rányomva a részletes nézete jön be a képnek (`DetailsView`)
 
 #### Caff részletes nézete (`DetailsView`)
 
+TODO
 
+TODO
+
+TODO
 
 ### Caff keresése (`SearchView`)
 
+Caff fájlok között tudnak a felhasználók keresni a fent megjelenített keresőmezővel (`Keyword`). Ide egy kulcsszót lehet beírni, majd a keresőikonra nyomva bejönnek a találatok.
 
+<img src="https://i.imgur.com/osyg1RO.png" width="333">
+
+TODO
 
 ### Caff feltöltése (`UploadView`)
 
+Egy caff feltöltéséhez a felhasználó be kell írjon egy címet (a kép nevét, `Title`), néhány kulcsszót (keresőszót, `Keywords`, ezek ", " karaktersorozattal elválasztott karaktersorozatok), és végül ki kell választania egy caff fájlt (a `+` gombra kattintva). Ennek sikerét az jelzi, hogy a képernyő közepén megjelenik a caff fájl néhány első karaktere. Ezután a `Upload photo` gombra nyomva a fájl feltöltődik.
 
+<img src="https://i.imgur.com/4Vt2aoM.png" width="333">
+
+<img src="https://i.imgur.com/3out1vU.png" width="333">
 
 ### Felhasználó módosítása, törlése (csak admin szerepként bejelentkezve jelenik meg) (`AdministratorView`)
 
