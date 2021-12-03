@@ -22,14 +22,14 @@ A funkcionális teszteléshez a következő teszteseteket fogjuk használni (min
 |                          | Kérő admin, CAFF fájl nem létezik          | ✓                                        |
 |                          | Kérő nem admin                             | ✓ (UI-ról helyesen nem elérhető funkció) |
 | CAFF fájl keresése       |                                            |                                          |
-|                          | CAFF fájl keresése                         |                                          |
+|                          | CAFF fájl keresése                         | ✓                                        |
 | CAFF fájl feltöltése     |                                            |                                          |
-|                          | Feltöltő létezik                           |                                          |
-|                          | Feltöltő nem létezik                       |                                          |
+|                          | Feltöltő létezik                           | ✓                                        |
+|                          | Feltöltő nem létezik                       | ✓ (UI-ról helyesen nem elérhető funkció) |
 | CAFF fájl letöltése      |                                            |                                          |
 |                          | CAFF fájl létezik                          |                                          |
 |                          | CAFF fájl nem létezik                      |                                          |
 | CAFF fájlhoz kommentelés |                                            |                                          |
-|                          | Felhasználó létezik, CAFF fájl létezik     |                                          |
-|                          | Felhasználó létezik, CAFF fájl nem létezik |                                          |
-|                          | Felhasználó nem létezik                    |                                          |
+|                          | Felhasználó létezik, CAFF fájl létezik     | ✓                                        |
+|                          | Felhasználó létezik, CAFF fájl nem létezik | ✓                                        |
+|                          | Felhasználó nem létezik                    | ✓ (UI-ról helyesen nem elérhető funkció) |
