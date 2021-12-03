@@ -10,7 +10,7 @@ Az Apple ajánlásainak megfelelően a UI-t a legkorszerűbb kerertrendszerben (
 
 A model, viewmodel rétegekben nincsen komplex, tesztelhető üzleti logika, mivel gyakorlatilag csak a backendtől megkapott válaszobjektumokat tesszük ki a UI-ra.
 
-Emelletta a funkcionális tesztelést is elvégeztük, mely során end-to-end teszteltük a rendszer funkcionalitásait. Ezt [Tesztelési dokumentáció / Funkcionális tesztelés wiki oldal](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Funkcion%C3%A1lis-tesztel%C3%A9s-dokument%C3%A1ci%C3%B3) alatt dokumentáltuk.
+Emellett a funkcionális tesztelést is elvégeztük, mely során end-to-end teszteltük a rendszer funkcionalitásait. Ezt [Tesztelési dokumentáció / Funkcionális tesztelés wiki oldal](https://github.com/mondokm/igaztalan_rendorok_2021/wiki/Funkcion%C3%A1lis-tesztel%C3%A9s-dokument%C3%A1ci%C3%B3) alatt dokumentáltuk.
 
 ![](https://i.imgur.com/4mayiem.png)
 
@@ -36,15 +36,19 @@ A tabok jelentik az app központját. A lenti tabokkal tud a felhasználó a fun
 
 ### Főképernyő (galéria) (`GalleryView`)
 
-Ezen a képernyőn az összes feltöltött caff fájlt (a nevükkel együtt) látja a felhasználó egy listában. Bármelyikre rányomva a részletes nézete jön be a képnek (`DetailsView`)
+Ezen a képernyőn az összes feltöltött caff fájlt (mely animálódik) - a nevükkel együtt - látja a felhasználó egy listában. Bármelyikre rányomva a részletes nézete jön be a képnek (`DetailsView`).
+
+A felső navigációs sáv jobb oldalán látható két gombbal lehet törölni magunkat az alkalmazásból (`Delete user`) illetve kijelentkezni (`Log out`).
+
+<img src="https://i.imgur.com/gPJzjME.png" width="333">
 
 #### Caff részletes nézete (`DetailsView`)
 
-Egy caff fájl részleteit láthatja a felhasználó. TODO
+Egy caff fájl részleteit láthatja a felhasználó. A fenti kép a caff fájl előnézete (mely animálódik), és alatta megjelennek a kommentek (ha vannak). Új kommentet a + ikonra nyomva lehet hozzáfűzni, melyet a másik a + ikonra nyomva lehet véglegesíteni (feltölteni).
 
-TODO
+<img src="https://i.imgur.com/XTkbxQ3.png" width="333">
 
-TODO
+<img src="https://i.imgur.com/oQffWAI.png" width="333">
 
 ### Caff keresése (`SearchView`)
 
@@ -52,7 +56,7 @@ Caff fájlok között tudnak a felhasználók keresni a fent megjelenített kere
 
 <img src="https://i.imgur.com/osyg1RO.png" width="333">
 
-TODO
+<img src="https://i.imgur.com/lW2XgbW.png" width="333">
 
 ### Caff feltöltése (`UploadView`)
 
@@ -69,3 +73,5 @@ A felhasználó egyedi azonosítóját (`User ID`) mindenképp szükséges megad
 Ha ezenkívül megadja az admin a felhasználó (új) felhasználónevét (`Username`) és jelszavát (`Password`), majd a `Change` gombra nyom, akkor az adott ID-jú felhasználó adatait meg tudja változtatni.
 
 <img src="https://i.imgur.com/FTdtWwt.png" width="333">
+
+## Külső könyvtárak
