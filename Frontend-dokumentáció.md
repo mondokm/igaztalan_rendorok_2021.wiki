@@ -40,7 +40,7 @@ Ezen a képernyőn az összes feltöltött caff fájlt (a nevükkel együtt) lá
 
 #### Caff részletes nézete (`DetailsView`)
 
-TODO
+Egy caff fájl részleteit láthatja a felhasználó. TODO
 
 TODO
 
