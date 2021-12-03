@@ -16,20 +16,44 @@ Emelletta a funkcionális tesztelést is elvégeztük, mely során end-to-end te
 
 # Funkcionalitás (képernyőképek)
 
-## Bejelentkezés és regisztráció (OpeningView)
+## Bejelentkezés és regisztráció (`OpeningView`)
+
+A bejelentkezés és a regisztráció az alábbi képernyőképeken látható. A felhasználó (sima felhasználó vagy admin) az első képen a felhasználónév (`Username`) és a jelszó (`Password`) megadásával, majd a `Login` gombra való nyomással tud bejelentkezni. Ehhez hasonlóan a második képen a felhasználónév (`Username`) és a jelszó (`Password`) megadásával, majd a `Register` gombra való nyomással tud regisztrálni. A kettő funkció között a fenti tabbal tud váltani (`Login` vagy `Registration` állapot).
+
+> :warning: **A jelszó minimálisan 8 karaker, melyben legalább egy kis- és egy nagybetűnek, egy számnak és egy speciális karakternek is szerepelnie is kell.**
 
 <img src="https://i.imgur.com/8WzUpcw.png" width="333">
 
-## Tabok (MainView)
+<img src="https://i.imgur.com/4jobdWW.png" width="333">
 
-### Főképernyő (galéria) (GalleryView)
+## Tabok (`MainView`)
 
-### Caff részletes nézete (DetailsView)
+A tabok jelentik az app központját. A lenti tabokkal tud a felhasználó a funkcionalitások között váltani. Az utolsó tab (`Change`) csak adminoknak jelenik meg. Az első képen egy sima felhasználó által látható képernyőkép látható, a második képen pedig egy admin felhasználó által látható képernyőkép látható.
 
-### Caff keresése (SearchView)
+<img src="https://i.imgur.com/4Vt2aoM.png" width="333">
 
-### Caff feltöltése (UploadView)
+<img src="https://i.imgur.com/FTdtWwt.png" width="333">
 
-### Felhasználó módosítása, törlése (csak admin szerepként bejelentkezve jelenik meg) (AdministratorView)
+### Főképernyő (galéria) (`GalleryView`)
+
+
+
+#### Caff részletes nézete (`DetailsView`)
+
+
+
+### Caff keresése (`SearchView`)
+
+
+
+### Caff feltöltése (`UploadView`)
+
+
+
+### Felhasználó módosítása, törlése (csak admin szerepként bejelentkezve jelenik meg) (`AdministratorView`)
+
+A felhasználó egyedi azonosítóját (`User ID`) mindenképp szükséges megadnia az adminnak. Ha ezt megadja, majd a kuka ikonra nyom (és létező ID-t adott meg), akkor az adott felhasználó törlésre kerül. Ekkor a többi mező tartalma nem lesz figyelembe véve.
+
+Ha ezenkívül megadja az admin a felhasználó (új) felhasználónevét (`Username`) és jelszavát (`Password`), majd a `Change` gombra nyom, akkor az adott ID-jú felhasználó adatait meg tudja változtatni.
 
 <img src="https://i.imgur.com/FTdtWwt.png" width="333">
