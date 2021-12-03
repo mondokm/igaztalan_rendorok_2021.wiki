@@ -79,3 +79,11 @@ Ha ezenkívül megadja az admin a felhasználó (új) felhasználónevét (`User
 <img src="https://i.imgur.com/FTdtWwt.png" width="333">
 
 ## Külső könyvtárak
+
+- Alamofire: a legelterjedtebb hálózati réteget kezelő könyvtár. Együttműködik a Swaggerrel, melyet használva a hálózati réteget generálni tudtuk. Így a módosítások csak ezt a generálást érintik, és az alkalmazás kódjába kevesebb módosítást igényelnek ezek a változások. Open source könyvtár. Az Apple által megírt URLSession rétegre épít, így biztonsági szempontból a teljesen (Apple) natív megközelítéshez van nagyon közel.
+
+- Kingfisher: a képek animálásában segített ez a könyvtár. Szintén elterjedt, sokan használják, open source könyvtár.
+
+- Swinject: dependency injection könyvtár, az app fejlesztését (modularizációját) könnyítette meg. Biztonsági rést nem hozott az appba. Open source.
+
+- Valet: a Valet egy modern keychain wrapper, mely elrejti előlünk a keychain régies, nem objektumorientált részeit. Open source, kódja megbízhatóan működik. Elterjedt könytár.
