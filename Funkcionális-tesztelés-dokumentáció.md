@@ -28,7 +28,7 @@ A funkcionális teszteléshez a következő teszteseteket fogjuk használni (min
 |                          | Feltöltő nem létezik                       | ✓ (UI-ról helyesen nem elérhető funkció) |
 | CAFF fájl letöltése      |                                            |                                          |
 |                          | CAFF fájl létezik                          | ✓                                        |
-|                          | CAFF fájl nem létezik                      |                                          |
+|                          | CAFF fájl nem létezik                      | ✓ (a letöltés ennek megfelelően sikertelen) |
 | CAFF fájlhoz kommentelés |                                            |                                          |
 |                          | Felhasználó létezik, CAFF fájl létezik     | ✓                                        |
 |                          | Felhasználó létezik, CAFF fájl nem létezik | ✓                                        |
